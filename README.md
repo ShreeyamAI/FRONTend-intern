@@ -9,6 +9,17 @@ A clean, responsive single-page portfolio built using only semantic HTML and mod
 - **Flexbox Layout**: Responsive navigation bar, About section alignment, and a Flexbox row of 3 project cards with hover lift transitions.
 - **Assets (`images/`)**: Local profile photo with meaningful `alt` text.
 
+## Screenshots
+
+### Desktop View — Header, About & Projects
+![Desktop Top View](screenshots/desktop-top.png)
+
+### Desktop View — Projects Hover Effect & Contact
+![Desktop Projects and Contact View](screenshots/desktop-projects-contact.png)
+
+### Mobile View
+![Mobile Responsive View](screenshots/mobile-view.png)
+
 ## Project Structure
 
 ```text
@@ -17,6 +28,10 @@ A clean, responsive single-page portfolio built using only semantic HTML and mod
 ├── style.css
 ├── images/
 │   └── profile.jpg
+├── screenshots/
+│   ├── desktop-top.png
+│   ├── desktop-projects-contact.png
+│   └── mobile-view.png
 └── README.md
 ```
 
