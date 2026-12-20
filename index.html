@@ -8,9 +8,24 @@
 </head>
 <body>
   <header>
-    <nav aria-label="Primary navigation">
+    <nav aria-label="Primary">
       <a class="brand" href="#about">Shreeyam Yadav</a>
-      <ul class="nav-links">
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-menu"
+        aria-label="Toggle menu"
+      >
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <ul id="primary-menu" class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -41,26 +56,17 @@
     </section>
 
     <section id="projects">
-      <h2>Projects</h2>
-      <div class="projects-grid">
-        <article class="project-card">
-          <h3>Weather Snapshot</h3>
-          <p>A clean single-day forecast card layout built with semantic HTML and Flexbox.</p>
-          <a href="#">View Project</a>
-        </article>
-
-        <article class="project-card">
-          <h3>Reading List Tracker</h3>
-          <p>An organized personal bookshelf page featuring category filters and crisp card spacing.</p>
-          <a href="#">View Project</a>
-        </article>
-
-        <article class="project-card">
-          <h3>Cafe Landing Page</h3>
-          <p>A responsive neighborhood coffee shop menu designed with CSS variables and box-model balance.</p>
-          <a href="#">View Project</a>
-        </article>
+      <div class="projects-header">
+        <h2>Projects</h2>
+        <div class="filter-buttons" role="group" aria-label="Filter projects by tag">
+          <button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="HTML/CSS" aria-pressed="false">HTML/CSS</button>
+          <button type="button" class="filter-btn" data-filter="JavaScript" aria-pressed="false">JavaScript</button>
+        </div>
       </div>
+
+      <p id="projects-status" class="visually-hidden" aria-live="polite"></p>
+      <div id="projects-grid" class="projects-grid"></div>
     </section>
 
     <section id="contact">
@@ -77,7 +83,9 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Shreeyam Yadav. Built with semantic HTML and CSS.</p>
+    <p>&copy; 2026 Shreeyam Yadav. Built with semantic HTML, CSS, and JavaScript.</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

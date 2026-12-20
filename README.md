@@ -1,23 +1,26 @@
-# Single-Page Portfolio — Shreeyam Yadav
+# Responsive Portfolio — Shreeyam Yadav
 
-A clean, responsive single-page portfolio built using only semantic HTML and modern CSS.
+A responsive single-page portfolio built with semantic HTML, mobile-first CSS, and vanilla JavaScript.
 
 ## What's Included
 
-- **Semantic HTML (`index.html`)**: Uses `<header>`, `<nav>`, `<main>`, `<section>` (`#about`, `#projects`, `#contact`), `<article>`, and `<footer>`.
-- **CSS Variables & Box Model (`style.css`)**: Consistent colour palette and typography defined in `:root`, smooth anchor scrolling (`scroll-behavior: smooth`), and balanced spacing.
-- **Flexbox Layout**: Responsive navigation bar, About section alignment, and a Flexbox row of 3 project cards with hover lift transitions.
+- **Semantic HTML (`index.html`)**: Uses `<header>`, `<nav>`, `<main>`, `<section>` (`#about`, `#projects`, `#contact`), and `<footer>`, with a mobile menu toggle button and filter controls.
+- **Mobile-First CSS (`style.css`)**: Consistent colour and font variables in `:root`, single-column layout by default for small screens (`375px+`), `@media (min-width: 768px)` breakpoint for inline navigation and horizontal Flexbox project cards, and active filter pill styling.
+- **Vanilla JavaScript (`script.js`)**:
+  - Mobile hamburger menu toggle (`.open` class on `<nav>`, `aria-expanded` sync, auto-close on nav link click or `Escape` key).
+  - Data-driven `projects` array rendered dynamically via `renderProjects()`.
+  - Interactive tag filter buttons (`All`, `HTML/CSS`, `JavaScript`) using `Array.prototype.filter()` and `.map()`.
 - **Assets (`images/`)**: Local profile photo with meaningful `alt` text.
 
 ## Screenshots
 
-### Desktop View — Header, About & Projects
+### Desktop View — Header, About & Dynamic Projects
 ![Desktop Top View](screenshots/desktop-top.png)
 
-### Desktop View — Projects Hover Effect & Contact
-![Desktop Projects and Contact View](screenshots/desktop-projects-contact.png)
+### Desktop View — Filtered JavaScript Projects & Contact
+![Desktop Filtered Projects View](screenshots/desktop-projects-contact.png)
 
-### Mobile View
+### Mobile View — Hamburger Menu & Stacked Layout
 ![Mobile Responsive View](screenshots/mobile-view.png)
 
 ## Project Structure
@@ -26,6 +29,7 @@ A clean, responsive single-page portfolio built using only semantic HTML and mod
 .
 ├── index.html
 ├── style.css
+├── script.js
 ├── images/
 │   └── profile.jpg
 ├── screenshots/
